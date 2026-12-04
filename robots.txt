@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://poooh357.github.io/sitemap.xml
-Sitemap: https://poooh357.github.io/Imigration-Guidebook/sitemap.xml
